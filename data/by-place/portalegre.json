@@ -543,18 +543,29 @@
   }
  ],
  "latest_news": {
-  "read_at": "2026-12-01T00:54Z",
+  "read_at": "2026-12-01T07:39Z",
   "by": "place.portalegre@PrompTugal.dinis (run by cl-6.places@PrompTugal.dinis)",
   "about": "Headlines read from the place's local outlets' public feeds: headline, link, source and time read only; nothing is copied from the articles. The sources' licences are not cleared by rights@, so these are leads with links, not for republication. Items with mentions_place true name the place in the headline.",
   "main_headline": {
-   "title": "Vinhos de Altitude | Serra de São Mamede Portalegre & Sabores e Tradições da Ser…",
-   "url": "https://canalalentejo.sapo.pt/vinhos-de-altitude-serra-de-sao-mamede-portalegre-sabores-e-tradicoes-da-ser/",
-   "source": "Canal Alentejo",
+   "title": "PSP deteve oito homens em Portalegre e Elvas numa semana",
+   "url": "https://radioportalegre.pt/psp-deteve-oito-homens-em-portalegre-e-elvas-numa-semana/",
+   "source": "Rádio Portalegre",
    "date": "2026-11-30",
-   "read_at": "2026-12-01T00:44:52Z",
+   "read_at": "2026-12-01T07:29:11Z",
    "names_place": true
   },
   "items": [
+   {
+    "title": "Mantendo a tradição de longa data, centenas de pessoas juntaram-se na transição …",
+    "url": "https://canalalentejo.sapo.pt/mantendo-a-tradicao-de-longa-data-centenas-de-pessoas-juntaram-se-na-transicao/",
+    "published": "2026-12-01T00:57Z",
+    "source": "Canal Alentejo",
+    "source_site": "https://canalalentejo.sapo.pt/",
+    "feed": "https://canalalentejo.sapo.pt/feed/",
+    "read_at": "2026-12-01T07:29:02Z",
+    "mentions_place": false,
+    "date": "2026-12-01"
+   },
    {
     "title": "A Agenda Cultural do mês de dezembro já está disponível para consulta e downloa…",
     "url": "https://canalalentejo.sapo.pt/a-agenda-cultural-do-mes-de-dezembro-ja-esta-disponivel-para-consulta-e-downloa/",
@@ -562,7 +573,7 @@
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
+    "read_at": "2026-12-01T07:29:02Z",
     "mentions_place": false,
     "date": "2026-12-01"
    },
@@ -573,7 +584,7 @@
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
+    "read_at": "2026-12-01T07:29:02Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -584,7 +595,7 @@
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
+    "read_at": "2026-12-01T07:29:02Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -595,7 +606,7 @@
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
+    "read_at": "2026-12-01T07:29:02Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -606,19 +617,8 @@
     "source": "Canal Alentejo",
     "source_site": "https://canalalentejo.sapo.pt/",
     "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
+    "read_at": "2026-12-01T07:29:02Z",
     "mentions_place": false,
-    "date": "2026-11-30"
-   },
-   {
-    "title": "Vinhos de Altitude | Serra de São Mamede Portalegre & Sabores e Tradições da Ser…",
-    "url": "https://canalalentejo.sapo.pt/vinhos-de-altitude-serra-de-sao-mamede-portalegre-sabores-e-tradicoes-da-ser/",
-    "published": "2026-11-30T19:00Z",
-    "source": "Canal Alentejo",
-    "source_site": "https://canalalentejo.sapo.pt/",
-    "feed": "https://canalalentejo.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:52Z",
-    "mentions_place": true,
     "date": "2026-11-30"
    },
    {
@@ -628,7 +628,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": true,
     "date": "2026-11-30"
    },
@@ -639,7 +639,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -650,7 +650,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -661,7 +661,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -672,7 +672,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -683,7 +683,7 @@
     "source": "Rádio Portalegre",
     "source_site": "https://radioportalegre.pt/",
     "feed": "https://radioportalegre.pt/feed/",
-    "read_at": "2026-12-01T00:45:01Z",
+    "read_at": "2026-12-01T07:29:11Z",
     "mentions_place": false,
     "date": "2026-11-30"
    },
@@ -694,7 +694,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": false,
     "date": null
    },
@@ -705,7 +705,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": false,
     "date": null
    },
@@ -716,7 +716,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": false,
     "date": null
    },
@@ -727,7 +727,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": true,
     "date": null
    },
@@ -738,7 +738,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": true,
     "date": null
    },
@@ -749,7 +749,7 @@
     "source": "Jornal de Portalegre",
     "source_site": "https://jornaldeportalegre.sapo.pt/",
     "feed": "https://jornaldeportalegre.sapo.pt/feed/",
-    "read_at": "2026-12-01T00:44:59Z",
+    "read_at": "2026-12-01T07:29:09Z",
     "mentions_place": true,
     "date": null
    }
